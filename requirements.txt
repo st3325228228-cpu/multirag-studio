@@ -1,0 +1,8 @@
+streamlit
+groq
+pypdf
+python-docx
+sentence-transformers
+numpy
+chromadb
+scikit-learn
